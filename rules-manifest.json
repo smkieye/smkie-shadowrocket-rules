@@ -23,9 +23,9 @@
   {
     "name": "ai",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list",
-    "rules": 249,
-    "source_sha256": "2873e605c1ee07a186adf0b154b222941d41f1942769e26ed519622ea3b934c3",
-    "converted_sha256": "7e031af595abad6576e2bc1d90c09221e772615bfa9b883ca44123dd1a1156f3"
+    "rules": 250,
+    "source_sha256": "33d1b264b2ed7e30ba990fb353d4fe7265c7f2d8adab4d2cb7070cfcde9b62ad",
+    "converted_sha256": "d4301e8307112505d5777859b2315efc308d05294a2f39743c419194ca3ba63c"
   },
   {
     "name": "github_domain",
@@ -45,8 +45,8 @@
     "name": "google_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.list",
     "rules": 1088,
-    "source_sha256": "44fd3a1f7fe1d3672d136a0bb7876df60f5840f0e246adf729e2cb8d40fcec1c",
-    "converted_sha256": "a45cb842d6c8c051c6326296cf7ee79f7e50aa8543facafcbd29a26ed2a7e4af"
+    "source_sha256": "fd0ed25a7f4ecb496eca67f276e76399f53d7e1bc46b85da10cfc61ee79895e4",
+    "converted_sha256": "f6c724f0067bbcbd4723d7c18e11e004ffca0f55b038dc409f9152b6f8e92d71"
   },
   {
     "name": "onedrive_domain",
@@ -59,15 +59,15 @@
     "name": "microsoft_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.list",
     "rules": 760,
-    "source_sha256": "d172cb9fab7b1d6c967ea64afe7eccbe272da23f7063984589e25596139c7b38",
-    "converted_sha256": "88633fcbbe9c4273e98fefddd328be18aa4667e5999d2e5d36dd91400db6c386"
+    "source_sha256": "1d70bc6828c22652f1d1cbe4ca350474194aa49f2171f85d6c3ca8a80f1ebbdf",
+    "converted_sha256": "d57dfd81eb82dcb2eca14130a5147a3e2a6384d7f49ffe05861b90fd87f75118"
   },
   {
     "name": "apple_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.list",
     "rules": 1675,
-    "source_sha256": "b1f79181b264c3bfe70ba4deb84a3f6b9717eb5ec79742d9ac8dfe1042067646",
-    "converted_sha256": "862aa31553258febf787d101f811633bccade678d46e90efb8ea3799bae3162f"
+    "source_sha256": "0cdf759472996bd394b4152bd616a615f5783bb85f040a1432fadafa41b00da8",
+    "converted_sha256": "f9a0164cbb120094b814e73b16a5e6ff505b816b59231b822f35db6262026ef0"
   },
   {
     "name": "tiktok_domain",
@@ -94,8 +94,8 @@
     "name": "disney_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.list",
     "rules": 224,
-    "source_sha256": "3d791b93bbc96a114bb0283d7723d47cf0751dd42a38e9bb966e0b923cce8ff4",
-    "converted_sha256": "b7d3ebc0a3aba83a16407fc510b387263fc345858be28ffa14da1ea56af6005d"
+    "source_sha256": "38a70a7f8cd7dcf2f49667718f9e5439b2f5a1a2f3fda8f6cc9efad302cc3847",
+    "converted_sha256": "e5d01c37824968554dd06f1b32408b4671646d22924f6e003db7acdbbeff2e04"
   },
   {
     "name": "hbomax_domain",
@@ -142,9 +142,9 @@
   {
     "name": "geolocation-!cn",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.list",
-    "rules": 26824,
-    "source_sha256": "478f257cc438e1381a2eba6fb5f460ad23c58fd87cc83318e4fac0c5209f33ca",
-    "converted_sha256": "a753531a43496e007e91c8a41ec55ccd275358ad76c71faaf5f612b95e16a036"
+    "rules": 26854,
+    "source_sha256": "cbf4bab7c475cf722c9a8c4fa9ea5e63db3a95545920b20d97e65645a8a4a0eb",
+    "converted_sha256": "cbe34fd5caf234eb955d8fb5d336ecd5e836f1fee919b5415ce6e55ecadb9e78"
   },
   {
     "name": "cn_domain",
