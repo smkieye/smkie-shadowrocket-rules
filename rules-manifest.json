@@ -10,8 +10,8 @@
     "name": "private_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.list",
     "rules": 132,
-    "source_sha256": "db9b2da8d7e90f09e183dcde096f72adaacd8de21e0f09d364b413085ecb7b57",
-    "converted_sha256": "5c02d1dbaa4aea2d3ebe3f47cae6ba3c357ab81830ac69f7d9743cf215988e13"
+    "source_sha256": "96cc92e8f14f7dfe47f34c4fb1699e27f5a0d4fb2b3ca9d8b057bcdce68c1ddc",
+    "converted_sha256": "b07dd333916223e8d369c5a95a5d080732492030df53bfe3d5bfafcfad7eea50"
   },
   {
     "name": "proxylite",
@@ -24,57 +24,57 @@
     "name": "ai",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list",
     "rules": 250,
-    "source_sha256": "ec9bd031426ba7a1f8b3261d18bf1d79de5ce6bb4516bb9300683b65d7f08d8b",
-    "converted_sha256": "893f53f1f82f03452bd98b10317314564dbc83bf7ab181ed8d38246a1c931ea0"
+    "source_sha256": "73a8ffebde93660a0f39623ccb7226001ea90637c7e20899a811126c7ee0534a",
+    "converted_sha256": "e54efeb91d3dc93cc299744f0f7eef84c0016077cb7d9617c10a35dc72dd072e"
   },
   {
     "name": "github_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.list",
-    "rules": 66,
-    "source_sha256": "df4830f1c82e3e5bfef499d48a9540e948bdb83235f1c3fd311780691bfd7fc0",
-    "converted_sha256": "716d9525722fcd070d174e3731bca377d44a48e82fa2fdd99d8f19cfc5f0ab5b"
+    "rules": 64,
+    "source_sha256": "c054d358e0ae0d07f18a48e6da19c6ac1d5d193a20e7520d54226509ab662c9a",
+    "converted_sha256": "3fd0835300b20a97f4b2d1a7c11ff7a6ecd7e9adbfae457236b1bc2c66d4c681"
   },
   {
     "name": "youtube_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list",
     "rules": 179,
-    "source_sha256": "d84abbe27a7acddbe1b01138845f73dea54e97203caff143fa92ea99e5e788fa",
-    "converted_sha256": "6e6bf7913b303dd10c8e70c26a21ffcf4b3f2aead5a35e0438286840d26436bd"
+    "source_sha256": "f49ac374f30def59e3265156447309953b8bae7a25ae9694eafeec434f85b9b1",
+    "converted_sha256": "d33296543bc337cde32f69d292e354c4acae01785f47edd6ffc591eb55189683"
   },
   {
     "name": "google_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.list",
-    "rules": 1088,
-    "source_sha256": "602790bf2c21ba9cbe305d35915ff71177e6d24941db63fed639505a1df9922e",
-    "converted_sha256": "b19fea3f4ff8937395c793bb1581f5cd813850df51bb223c42c1f127c4e2fdc8"
+    "rules": 968,
+    "source_sha256": "7f3fd141568cb1e84844a7bfd2b449aa8751ad090f600be9457da54758038368",
+    "converted_sha256": "222e71f516b4f7d7036f465d401566c347e7a221283bae679077977c6dbdd870"
   },
   {
     "name": "onedrive_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/onedrive.list",
-    "rules": 16,
-    "source_sha256": "9c11417141d57b2f1f8d4474602858c65f28185304103afedea6eb5a1182b72a",
-    "converted_sha256": "4aed9cf797b59c484d57e5a927656f401ebddf22d0f4173f11abd587b95bff01"
+    "rules": 11,
+    "source_sha256": "d0f783b6bfe8cba974cf091125441421293f8942a5fccc9f5d951d3079694dd0",
+    "converted_sha256": "57988c910c792122f6b48685cbf53489ea323cd88d6650e76e922d13771e7104"
   },
   {
     "name": "microsoft_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.list",
-    "rules": 760,
-    "source_sha256": "ab7e6207953a179375d4df98c37cd50b59765ee2ff7a8a1796cd9456275c388e",
-    "converted_sha256": "1d055882cbd0d9390e447dd9d38f038eadcf738e75af374cb3ce2ad5416ff279"
+    "rules": 713,
+    "source_sha256": "0c8778eff6cea2a7997bba0d27bcf327aaeecfb745644ec5a5d55746ff2f006f",
+    "converted_sha256": "4d36841386beb52cd5560ca96e16557d15b99e05b6c83cd19afd461ec4d61b1c"
   },
   {
     "name": "apple_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.list",
-    "rules": 1675,
-    "source_sha256": "7e7470e6a0ce22cefd93d867feb4b329e82e28981c75dccce07bff8edbd3f4ca",
-    "converted_sha256": "2009af14de120269770097069f141415d0e857efe731881b5c1832e99bcf3ef9"
+    "rules": 1668,
+    "source_sha256": "00129455f5fd9055fea7e7f2d6b6fa2b851a00640b560b44e95400dec2c2219b",
+    "converted_sha256": "4fdf4293f41442948eb71161830018ce6de54515f50c0dfa5755fac309e0cc85"
   },
   {
     "name": "tiktok_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.list",
     "rules": 40,
-    "source_sha256": "5da713785d488fd53a761fcd24dec192d18f2b7f92eed79e05b35e0912c74ab6",
-    "converted_sha256": "432a2756ee6faa74e0fc780b99795c318966395dd8a8667c720adf8bf675fa9d"
+    "source_sha256": "ec31533b1af61befaa7201b608cb9edefa74fe1ff11925d8a822868751ad6045",
+    "converted_sha256": "0e0bdfcb96ec3d3ecced52fc68d7753fb02d64e839c30829703f385c8280592e"
   },
   {
     "name": "telegram_domain",
@@ -87,29 +87,29 @@
     "name": "netflix_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.list",
     "rules": 24,
-    "source_sha256": "aa3e83152b51840332440177399fcae048733419f4dde7a65383757beedf369a",
-    "converted_sha256": "5bc4d4101b11a949e2b000e9cae8940ed8ffc82cd3d17568906b69137b3b76f1"
+    "source_sha256": "125b0767cd787387d77bb0b42444418e96d23eedd2f941188c00bd613de4f720",
+    "converted_sha256": "5addafaf55da304b039ea7c5df2267e637e922b48b97d8a72aa6d9c05b3bf5f5"
   },
   {
     "name": "disney_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.list",
-    "rules": 224,
-    "source_sha256": "38a70a7f8cd7dcf2f49667718f9e5439b2f5a1a2f3fda8f6cc9efad302cc3847",
-    "converted_sha256": "e5d01c37824968554dd06f1b32408b4671646d22924f6e003db7acdbbeff2e04"
+    "rules": 222,
+    "source_sha256": "47350cdea5176fb1a595d5da00b3ee76cad8701278f359541712d6fa40a84da9",
+    "converted_sha256": "17de6a5f65eb89fb0438ee4b1652511334a253cbb2dcea1a4f912fd462121702"
   },
   {
     "name": "hbomax_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hbo.list",
     "rules": 65,
-    "source_sha256": "1aabe139b16a11aa7cbc88391cd17860e3fcd542a3f41bb988486eb31c2b4ada",
-    "converted_sha256": "a7e0a1ec02a04100a84d3952003cd870ab0a159854a91d8cd144ca20d301e652"
+    "source_sha256": "bf90b8f092d14139ea1c30bf3a06118c4bd099e5f15c13e90e3e99ca1830923b",
+    "converted_sha256": "188ca09e8480059ce25a420edcf3b9ae6afed37f5df71781e17ca453a5b8141d"
   },
   {
     "name": "paypal_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.list",
     "rules": 245,
-    "source_sha256": "ceff7120641d50e10bb1dafa2578459db50a7511d28df1176322a9730c1ccda2",
-    "converted_sha256": "a815e9ae04b871086776a0800bf11d4de56518d8d2b299b06b18e44837b75b67"
+    "source_sha256": "852680ac539ee418942dbda1d9a4a2bdaa81c12ffc7d445ed785a5cba757bb07",
+    "converted_sha256": "291c87b9f58781786a3eb4a353774a8e05746ceee884456042b50512af999e60"
   },
   {
     "name": "apple_ip",
@@ -121,9 +121,9 @@
   {
     "name": "google_ip",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/google.list",
-    "rules": 6663,
-    "source_sha256": "68b5d981e6235f75fabd84d165dadc290b815323bfba2763a31977cf0fea87b5",
-    "converted_sha256": "a062d6e13dc593e0cb9777272085009c0d796f6ccc4acf94c01f58c7d44c9c89"
+    "rules": 6698,
+    "source_sha256": "997bcd93ac87dc99770063470db265b4315020f72d2cf4993497e656409c4839",
+    "converted_sha256": "2cbaa083138865f1ebab2fefdafbfd06fdec3e7ffb45863e797fc9538019e7ff"
   },
   {
     "name": "netflix_ip",
@@ -142,22 +142,22 @@
   {
     "name": "geolocation-!cn",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.list",
-    "rules": 26855,
-    "source_sha256": "04d87eee5349d0a5e9340e639b1c85f53735313e2af06cd3600d9e040230f852",
-    "converted_sha256": "2d539bb5cfb431d81f2b217cdb5cc07757176cb0b3c60cb3545aeeb0473da18f"
+    "rules": 26942,
+    "source_sha256": "072d82ccbd540d4243e183d10083d27d112a419ec1728b8e8846ef507e6af7a1",
+    "converted_sha256": "c76fd1c2feec633d3e40251489539c91018d1953eb02fe09c442d6e7ea4d5ecf"
   },
   {
     "name": "cn_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list",
-    "rules": 110177,
-    "source_sha256": "703c706f925afa756a404136ce2cbea856763969d241280ce55345519dc9332f",
-    "converted_sha256": "8f3ffcf0f935dbe85ec2092c92abe593678b932877f67163dc3f5befe43d4c72"
+    "rules": 108733,
+    "source_sha256": "6a5ef1c478f261ceb67ee75586ce904f35ff6940702b535c8d2d5b2aab998f0d",
+    "converted_sha256": "aa85e77f960d6ecb0db93642ead4baae66029d5c86b366ba4fcbb6e489f66757"
   },
   {
     "name": "cn_ip",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.list",
-    "rules": 5427,
-    "source_sha256": "a7cb40d7e3082bef6d33f8c3bb2039e3b210c119b456e3ab0bb18879c5d5af52",
-    "converted_sha256": "0455ac6c4b7381e3e775f0cd5c9127c0707c325d1308b1d3c2a56fb9b3505517"
+    "rules": 5404,
+    "source_sha256": "0030f507355b702d4cde8e8cee42462630957e25a10c30ec6cafff6c76eaf754",
+    "converted_sha256": "99fac8beeafcf0adbea8a99bdb09a5d33fb89b9fc62538a8080cc26d94fc4858"
   }
 ]
