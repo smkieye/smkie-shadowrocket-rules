@@ -23,9 +23,9 @@
   {
     "name": "ai",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list",
-    "rules": 250,
-    "source_sha256": "73a8ffebde93660a0f39623ccb7226001ea90637c7e20899a811126c7ee0534a",
-    "converted_sha256": "e54efeb91d3dc93cc299744f0f7eef84c0016077cb7d9617c10a35dc72dd072e"
+    "rules": 253,
+    "source_sha256": "ac3d120373edd73fcb90e49b564b7e8038d1ccbe32f51232c3d277e505f9d253",
+    "converted_sha256": "bab237e74a8366b5cd40605eb701dd57f1706bcb1dedfeae78fa9eefdf2bdf33"
   },
   {
     "name": "github_domain",
@@ -44,9 +44,9 @@
   {
     "name": "google_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.list",
-    "rules": 968,
-    "source_sha256": "7f3fd141568cb1e84844a7bfd2b449aa8751ad090f600be9457da54758038368",
-    "converted_sha256": "222e71f516b4f7d7036f465d401566c347e7a221283bae679077977c6dbdd870"
+    "rules": 969,
+    "source_sha256": "c3c577777aedf0948e0d3b737f771e4c34df8c242f66f75f819b718858ab5f8e",
+    "converted_sha256": "b23cba0605668467534c828b9e9fc6525c7a6122e29a4d4bae1a1672bc94a331"
   },
   {
     "name": "onedrive_domain",
@@ -142,16 +142,16 @@
   {
     "name": "geolocation-!cn",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.list",
-    "rules": 26942,
-    "source_sha256": "072d82ccbd540d4243e183d10083d27d112a419ec1728b8e8846ef507e6af7a1",
-    "converted_sha256": "c76fd1c2feec633d3e40251489539c91018d1953eb02fe09c442d6e7ea4d5ecf"
+    "rules": 26947,
+    "source_sha256": "46e8b98fd670cf907619f584331c1c16fd6ae0166aded3b15514c2af3f988d9c",
+    "converted_sha256": "ac9243e4858217dbf36a7f6c020f87214244add7501198e4714aa2fb616a171c"
   },
   {
     "name": "cn_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list",
-    "rules": 108733,
-    "source_sha256": "6a5ef1c478f261ceb67ee75586ce904f35ff6940702b535c8d2d5b2aab998f0d",
-    "converted_sha256": "aa85e77f960d6ecb0db93642ead4baae66029d5c86b366ba4fcbb6e489f66757"
+    "rules": 108671,
+    "source_sha256": "66eee01db8fc6e745be0ae2a68baaf0fdea6f6b5163e9d8992aae48be105a7d2",
+    "converted_sha256": "ab9fb4340e917a2e65bab784a2f997e2f728abe31b559360080d913b13b1c5bb"
   },
   {
     "name": "cn_ip",
