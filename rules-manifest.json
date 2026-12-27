@@ -142,9 +142,9 @@
   {
     "name": "geolocation-!cn",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.list",
-    "rules": 26947,
-    "source_sha256": "46e8b98fd670cf907619f584331c1c16fd6ae0166aded3b15514c2af3f988d9c",
-    "converted_sha256": "ac9243e4858217dbf36a7f6c020f87214244add7501198e4714aa2fb616a171c"
+    "rules": 26948,
+    "source_sha256": "bfd32bc9627112a8c6baed82980172cd56ffed2f80699bd321d156461b68bdd8",
+    "converted_sha256": "d1def502bf32e01bb6ecaa6412768566b835f68393704c466606d706c50420d7"
   },
   {
     "name": "cn_domain",
