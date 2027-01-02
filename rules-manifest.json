@@ -149,9 +149,9 @@
   {
     "name": "cn_domain",
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list",
-    "rules": 108686,
-    "source_sha256": "5a2c20a89f707801122e17b77ac23136d2437d88914f6dd5f669b6a7009703a8",
-    "converted_sha256": "1648acebd77eb175913c506c0c0e0a2019c5e8c9caa02ce8b04c5a50db4479ac"
+    "rules": 108733,
+    "source_sha256": "409a3c3fe197ad6ef2907c97685bc4afe20b1dbfae418a8317744af927a5134a",
+    "converted_sha256": "55d2d177711db8aae1b3a57b55b97778feb357d91144c0c124220bff08e48013"
   },
   {
     "name": "cn_ip",
